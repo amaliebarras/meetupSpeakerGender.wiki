@@ -1,4 +1,4 @@
-> 12/3/2016
+###  12/3/2016
 
 * deleted meetupDataSum.py - superseded by meetupSpeakerWide.py
 * renamed the output files meetupSingleMulti.csv & meetupSingleSum.csv to SingleSpeaker.csv & MultipleSpeakers.csv so as to better reflect their nature
