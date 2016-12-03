@@ -12,3 +12,4 @@
 * in addition to the current csv, it also prints a template of the notated csv file
 * it now reads the list of meetup groups from a list
 * increased the amount of events returned from 20 to however many exist in the specified timeframe
+* added notationBot.py to do a first pass at the annotation process using pronouns
