@@ -1,4 +1,3 @@
-# Changelog
 > 12/3/2016
 
 * deleted meetupDataSum.py - superseded by meetupSpeakerWide.py
